@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mohammad site</title>
+    <link rel="stylesheet" href="first site.css">
+</head>
+<body>
+    
+
+    <section id="header">
+        <div class="container">
+            <img src="images/logo mo.png" class="logo" >
+            <div class="header-text">
+                <h1>learn programming with our site</h1>
+                <span class="square"></span>
+                <p>Lorem ipsum, dolor sit amet consectetur 
+                    adipisicing elit. Placeat quae repudiandae, 
+                    voluptas eveniet esse in ex molestiae 
+                    et fugiat non, minima sequi iusto veniam fuga 
+                    quaerat, hic harum dolor? Dignissimos!</p>
+                    <button class="btn">read more</button>
+                    <div class="line">
+                        <span class="line1"></span>
+                        <br>
+                        <span class="line2"></span>
+                        <br>
+                        <span class="line3"></span>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+<nav id="sidenav">
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About us</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Offers</a></li>
+        <li><a href="#">Contact us</a></li>
+    </ul>
+</nav>
+<img src="images/menu.png" id="menubtn">
+
+
+<!--About us-->
+<section id="about-us">
+    <div class="about-left"><img src="images/about.png" ></div>
+    <div class="about-right">
+        <div class="about-text">
+            <h1>About us</h1>
+            <span class="square"></span>
+            <p>Lorem ipsum dolor, sit amet consectetur 
+                adipisicing elit. Facere error optio quisquam
+                 nemo quo? Porro ipsum aliquid error,
+                 sapiente molestias hic architecto laborum 
+                 sit debitis minima tenetur 
+                 provident amet ducimus?</p>
+                 <br>
+                 <div class="line">
+                    <span class="line1"></span>
+                    <br>
+                    <span class="line2"></span>
+                    <br>
+                    <span class="line3"></span>
+                </div>
+                <br>
+                <h2>
+                    "we are the best team to explain the courses"
+                    ,programming and desiegne
+                </h2>
+                <h3>Mohammad Ghosn</h3>
+
+        </div>
+    </div>
+    
+</section>
+
+
+
+
+<script>
+    var mb = document.getElementById('menubtn');
+    var sv = document.getElementById('sidenav');
+    sv.style.right = "-250px";
+    mb.onclick = function(){
+        if(sv.style.right == "-250px"){
+            sv.style.right="0"
+        }else{
+            sv.style.right="-250px"
+        }
+    }
+</script>
+
+
+<!--features-->
+<section id="features">
+    <div class="feature-row">
+        <div class="feature-col">
+            <img src="images/pic-1.png" >
+            <h4>learn online</h4>
+            <p>we will explain the courses online</p>
+
+        </div>
+        <div class="feature-col">
+            <img src="images/pic-2.png" >
+            <h4>learn online</h4>
+            <p>we will explain the courses online</p>
+
+        </div>
+        <div class="feature-col">
+            <img src="images/pic-3.png" >
+            <h4>learn online</h4>
+            <p>we will explain the courses online</p>
+
+        </div>
+    </div>
+    <div class="feature-btn">
+        <div class="line">
+            <span class="line1"></span>
+            <br>
+            <span class="line2"></span>
+            <br>
+            <span class="line3"></span>
+        </div>
+        <button class="btn">Get start free</button>
+    </div>
+</section>
+
+
+<!--coureses-->
+<section id="courses">
+    <div class="container co">
+            <div class="courses-left">
+                <div class="courses-text">
+                    <h1>Browse our Top <br> Courses</h1>
+                    <span class="square"></span>
+                    <p>
+                        Lorem ipsum dolor sit amet consec
+                        tetur, adipisicing elit. Nat
+                        us repellendus, minima consequuntur do
+                        lores quod iusto mollitia, in
+                         harum esse commodi facilis labore exercitatio
+                        nem doloremque perspiciatis
+                        ? Rem, doloremque ipsam. Reiciendis, eius!
+                    </p>
+                    <button class="btn">veiw all courses</button>
+                    <div class="line">
+                        <span class="line1"></span>
+                        <br>
+                        <span class="line2"></span>
+                        <br>
+                        <span class="line3"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="courses-right">
+                <img src="images/course.png" >
+
+            </div>
+    </div>
+</section>
+
+<!--offers-->
+
+<section id="offer">
+    <div class="about-left"><img src="images/offer.png" ></div>
+    <div class="about-right">
+        <div class="about-text">
+            <h1>Limitless course</h1>
+            <span class="square"></span>
+            <p>Lorem ipsum dolor, sit amet consectetur 
+                adipisicing elit. Facere error optio quisquam
+                 nemo quo? Porro ipsum aliquid error,
+                 sapiente molestias hic architecto laborum 
+                 sit debitis minima tenetur 
+                 provident amet ducimus?</p>
+                 <br>
+                 <button class="btn">Start now</button>
+                 <br>
+                 <br>
+                 <div class="line">
+                    <span class="line1"></span>
+                    <br>
+                    <span class="line2"></span>
+                    <br>
+                    <span class="line3"></span>
+                </div>
+                <br>
+                <h2>
+                    "we are the best team to explain the courses"
+                    ,programming and desiegne
+                </h2>
+                <h3>Mohammad Ghosn</h3>
+
+        </div>
+    </div>
+    
+</section>
+
+<!--contact us-->
+
+<section id="contact">
+    <div class="container contactus">
+        <div class="contact-left">
+            <h1>sign up to learn <br> on our site</h1>
+            <form action="">
+                <input type="text" placeholder="username">
+                <input type="email" placeholder="your email">
+                <input type="password" placeholder="your password">
+                <div class="btn-sign">
+                    <button class="btn">Sign up</button>
+                    <button class="btn">log in</button>
+                </div>
+                
+            </form>
+            <div class="line">
+                <span class="line1"></span><br>
+                <span class="line2"></span><br>
+                <span class="line3"></span>
+            </div>
+        </div>
+        <div class="contact-right">
+            <img src="images/contact.png" >
+        </div>
+    </div>
+</section>
+
+
+<!--footer-->
+<section id="footer">
+    <div class="container footer-row">
+        <hr>
+        <div class="footer-left">
+          <div class="footer-links">
+            <div class="links-title">
+                <h4>Products</h4>
+                <small>our plans</small><br>
+                <small>Free Trail</small>
+                
+
+            </div>
+            <div class="links-title">
+                <h4>Products</h4>
+                <small>our plans</small><br>
+                <small>Free Trail</small>
+                
+
+            </div>
+            <div class="links-title">
+                <h4>Products</h4>
+                <small>our plans</small><br>
+                <small>Free Trail</small>
+                
+
+            </div>
+            <div class="links-title">
+                <h4>Products</h4>
+                <small>our plans</small><br>
+                <small>Free Trail</small>
+                
+
+            </div>
+          </div>
+        </div>
+            <div class="footer-right">
+                <div class="footer-info">
+                    <div class="copy-write">
+                        <small>Email:mhmd@gmail.com</small><br>
+                        <small>Tel:0909988787</small><br>
+                        <small>Copywrite2021</small>
+                    </div>
+                    <div class="footer-logo">
+                        <img src="images/logo mo.png" >
+                    
+                    </div>
+                </div>
+            </div>
+
+    </div>
+
+</section>
+
+
+<div class="social-icons">
+    <img src="images/facebook.png" alt="facebook">
+    <img src="images/instagram.png" alt="instgram">
+    <img src="images/linkedin.png" alt="linkedin">
+    <img src="images/twitter.png" alt="twitter">
+</div>
+
+
+
+</body>
+</html>
